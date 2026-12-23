@@ -1,8 +1,6 @@
-*{box-sizing:border-box}body{margin:0;font:16px/1.5 Arial,sans-serif;background:#eef1f7;color:#1c2333}
-main{max-width:820px;margin:auto;padding:20px}form,label{display:grid;gap:8px;margin-bottom:14px;text-transform:capitalize}form{text-transform:none}
-input,textarea{width:100%;padding:10px;border:1px solid #bcc5d8;font:inherit}textarea{min-height:90px}
-button,nav a{background:#0b1f4d;color:#fff;border:0;padding:9px 16px;cursor:pointer;text-decoration:none;justify-self:start}
-.del{background:#a32626}.link{background:none;color:#0b1f4d;text-decoration:underline}
-nav{position:sticky;top:0;background:#fff;border-bottom:4px solid #f7b500;padding:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-details{background:#fff;padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:bold;text-transform:capitalize}
-input[readonly]{background:#eee}img[hidden]{display:none}footer{text-align:center;padding:20px;background:#07153a;color:#fff}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Trailflex Admin</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/admin.css"></head><body><main id="root"></main>
+<footer>© 2026. Designed by BluePeak Solutions</footer>
+<script src="js/data.js"></script><script src="js/admin.js"></script></body></html>
